@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en" data-tema="claro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AurealNix</title>
+<meta name="claude:search" content="Home page of AurealNix, a spare-time project that brings current Linux to hardware its makers stopped updating. Visitors see the Orange Pi 4A images as the featured project and cards for the TrimUI Smart Pro S handheld, an AIC8800D80 USB Wi-Fi dongle on Linux, PCSX-ReARMed on SDL3 and experimental Vulkan for the Mali-G57. Warm black and orange cards in dark mode, with a light mode button, like a clean open-source project landing page.">
+<meta name="description" content="AurealNix: current Linux for hardware its makers stopped updating. Orange Pi 4A images on kernel 6.18 LTS, TrimUI Smart Pro S, AIC8800D80 Wi-Fi on Linux, PCSX-ReARMed on SDL3 and PanVK for the Mali-G57.">
+<script>try{var t=localStorage.getItem("aurealnix-tema");if(t)document.documentElement.setAttribute("data-tema",t)}catch(e){}</script>
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'><rect x='3' y='3' width='18' height='18' rx='3' fill='none' stroke='%23fb923c' stroke-width='2'/><rect x='8' y='8' width='8' height='8' rx='1.5' fill='%23fb923c'/></svg>">
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <linearGradient id="carcasa" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a2f36"/><stop offset="1" stop-color="#15181c"/></linearGradient>
+    <linearGradient id="pantalla" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1d4fd6"/><stop offset="1" stop-color="#0a2a7a"/></linearGradient>
+  </defs>
+</svg>
+
+<a class="saltar" href="#contenido">Skip to main content</a>
+
+<header class="cabecera">
+  <nav class="nav" aria-label="Main">
+    <a class="marca" href="#contenido">
+      <svg class="marca-icono" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+        <rect x="3" y="3" width="18" height="18" rx="3" fill="none" stroke="currentColor" stroke-width="2"/>
+        <rect x="8" y="8" width="8" height="8" rx="1.5" fill="currentColor"/>
+      </svg>
+      <span>Aureal<strong>Nix</strong></span>
+    </a>
+    <ul class="nav-lista">
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#how">How it's done</a></li>
+      <li><a href="#support">Support</a></li>
+      <li><a href="https://github.com/ut-slayer">GitHub</a></li>
+    </ul>
+    <div class="nav-acciones">
+      <button type="button" id="tema" class="boton-tema" aria-pressed="false">Dark mode</button>
+      <a class="boton boton-kofi boton-compacto" href="https://ko-fi.com/aurealnix">Ko-fi</a>
+    </div>
+  </nav>
+</header>
+
+<main id="contenido">
+
+  <section class="portada">
+    <p class="version">Open source · spare-time project</p>
+    <h1>Current Linux for hardware its makers left behind</h1>
+    <p class="entradilla">
+      Boards, handhelds and gadgets that shipped with an old kernel and no
+      updates, brought to a maintained Linux and tested on the real device
+      before anything is published.
+    </p>
+    <p class="portada-acciones">
+      <a class="boton boton-principal" href="orangepi-4a/">Orange Pi 4A images</a>
+      <a class="boton boton-secundario" href="#projects">See all projects</a>
+    </p>
+    <p class="portada-nota">Free to use. Donations pay for the hours and the test hardware.</p>
+  </section>
+
+  <section id="projects" class="seccion" aria-labelledby="projects-title">
+    <h2 id="projects-title">Projects</h2>
+    <p class="seccion-intro">Each one runs on hardware I own and was tested there before it went public.</p>
+
+    <article class="tarjeta destacado">
+      <div class="cuerpo">
+        <span class="estado">Released · v0.5</span>
+        <h3>Mainline Linux for the Orange Pi 4A</h3>
+        <p>Ready-to-flash images for the Allwinner T527 / A523 board on kernel 6.18 LTS: an accelerated desktop, HDMI and headphone audio, Wi-Fi, Ethernet and NVMe. Four images (CLI, GNOME, Kubuntu, Cinnamon) and the full 143-patch kernel series, all public.</p>
+        <div class="acciones">
+          <a class="boton boton-principal" href="orangepi-4a/">Images, status and journey</a>
+          <a class="boton boton-secundario" href="https://github.com/ut-slayer/orangepi-4a-mainline">Source</a>
+        </div>
+      </div>
+      <div class="captura">
+        <img src="orangepi-4a/kubuntu-desktop.png" width="1360" height="768" alt="KDE Plasma on Wayland on the Orange Pi 4A, with fastfetch showing kernel 6.18 and the T527 at 1.8 GHz">
+      </div>
+    </article>
+
+    <ul class="tarjetas">
+      <li class="tarjeta proyecto">
+        <div class="medio">
+          <svg viewBox="0 0 480 280" role="img" aria-label="Handheld game console">
+            <rect x="30" y="64" width="420" height="190" rx="70" fill="#0f1114"/>
+            <rect x="30" y="54" width="420" height="190" rx="70" fill="url(#carcasa)"/>
+            <rect x="134" y="80" width="212" height="134" rx="10" fill="#07090b"/>
+            <rect x="142" y="88" width="196" height="118" rx="4" fill="url(#pantalla)"/>
+            <path d="M142 176 Q200 132 244 156 T338 132 L338 206 L142 206 Z" fill="#fb923c"/>
+            <circle cx="300" cy="118" r="13" fill="#ffd27a"/>
+            <g fill="#3b414a"><rect x="64" y="122" width="44" height="14" rx="3"/><rect x="79" y="107" width="14" height="44" rx="3"/></g>
+            <circle cx="394" cy="114" r="10" fill="#e6261f"/><circle cx="372" cy="134" r="10" fill="#ffb400"/><circle cx="416" cy="134" r="10" fill="#00a05a"/><circle cx="394" cy="154" r="10" fill="#0a5cff"/>
+            <circle cx="86" cy="190" r="18" fill="#1f2328"/><circle cx="394" cy="196" r="18" fill="#1f2328"/>
+          </svg>
+        </div>
+        <div class="cuerpo">
+          <span class="estado aviso">In progress</span>
+          <h3>TrimUI Smart Pro S</h3>
+          <p>The handheld uses the same A523 family chip as the Orange Pi 4A, so the kernel work carries over. Mainline Linux already runs on it, display included.</p>
+          <p>A release is likely once the next LTS kernel is out. Nothing to download yet.</p>
+        </div>
+      </li>
+
+      <li class="tarjeta proyecto">
+        <div class="medio">
+          <img src="img/aic8800-dongle.jpg" width="735" height="919" loading="lazy" alt="The KEBIDUMEI AX900 dongle: a black USB stick with a green WiFi 6 logo, Driver Free and BT+AX900 USB Adapter printed on it">
+        </div>
+        <div class="cuerpo">
+          <span class="estado">Works</span>
+          <h3>The "RTL8851BU" dongle that is really an AIC8800D80</h3>
+          <p>A WiFi 6 + Bluetooth USB stick sold as a Realtek ships with an AICSemi chip that Linux has no driver for. One <code>install.sh</code> sets up Radxa's driver with DKMS and a udev rule. Tested on Ubuntu 26.04 and 26.10.</p>
+          <div class="acciones"><a class="boton boton-secundario boton-compacto" href="https://github.com/ut-slayer/aic8800d80-aliexpress-linux">Install guide</a></div>
+        </div>
+      </li>
+
+      <li class="tarjeta proyecto">
+        <div class="medio">
+          <svg viewBox="0 0 480 280" role="img" aria-label="Game controller">
+            <path d="M120 70 L360 70 C430 70 460 150 450 210 C442 252 400 262 370 230 L330 190 L150 190 L110 230 C80 262 38 252 30 210 C20 150 50 70 120 70 Z" fill="#0f1114" transform="translate(0 10)"/>
+            <path d="M120 70 L360 70 C430 70 460 150 450 210 C442 252 400 262 370 230 L330 190 L150 190 L110 230 C80 262 38 252 30 210 C20 150 50 70 120 70 Z" fill="url(#carcasa)"/>
+            <g fill="#3b414a"><rect x="94" y="118" width="58" height="18" rx="4"/><rect x="114" y="98" width="18" height="58" rx="4"/></g>
+            <circle cx="364" cy="102" r="13" fill="#e6261f"/><circle cx="338" cy="128" r="13" fill="#ffb400"/><circle cx="390" cy="128" r="13" fill="#00a05a"/><circle cx="364" cy="154" r="13" fill="#0a5cff"/>
+            <rect x="206" y="118" width="26" height="10" rx="5" fill="#fb923c"/><rect x="248" y="118" width="26" height="10" rx="5" fill="#fb923c"/>
+            <circle cx="180" cy="178" r="22" fill="#1f2328"/><circle cx="300" cy="178" r="22" fill="#1f2328"/>
+          </svg>
+        </div>
+        <div class="cuerpo">
+          <span class="estado">Works · fork</span>
+          <h3>PCSX-ReARMed on SDL3</h3>
+          <p>The emulator's standalone frontend ported to SDL3, for Wayland and KMSDRM, with gamepad hotplug, rumble and a portable mode. Core and plugins untouched; all credit for PCSX-ReARMed goes to notaz and its authors. Tested on a PC so far.</p>
+          <div class="acciones"><a class="boton boton-secundario boton-compacto" href="https://github.com/ut-slayer/pcsx_rearmed/tree/sdl3">Source, sdl3 branch</a></div>
+        </div>
+      </li>
+
+      <li class="tarjeta proyecto">
+        <div class="medio">
+          <svg viewBox="0 0 480 300" role="img" aria-label="Shaded 3D cube">
+            <path d="M240 40 L380 110 L240 180 L100 110 Z" fill="#fdba74"/>
+            <path d="M100 110 L240 180 L240 270 L100 200 Z" fill="#fb923c"/>
+            <path d="M380 110 L240 180 L240 270 L380 200 Z" fill="#c2410c"/>
+            <path d="M240 40 L380 110" stroke="#fff" stroke-opacity=".6" stroke-width="3"/>
+            <g stroke="#17140f" stroke-opacity=".25" stroke-width="2"><path d="M170 145 L170 235"/><path d="M310 145 L310 235"/><path d="M100 155 L240 225"/><path d="M380 155 L240 225"/></g>
+          </svg>
+        </div>
+        <div class="cuerpo">
+          <span class="estado aviso">Experimental</span>
+          <h3>Vulkan for the Mali-G57</h3>
+          <p>Mesa 26.3 with PanVK built for the Mali-G57 (Valhall v9, Job Manager) of the TrimUI Smart Pro S, a GPU generation Mesa's Vulkan driver does not cover yet. Not part of Mesa upstream and not for daily use.</p>
+          <div class="acciones"><a class="boton boton-secundario boton-compacto" href="https://github.com/ut-slayer/mesa-panvk-g57">Repository</a></div>
+        </div>
+      </li>
+    </ul>
+  </section>
+
+  <section id="how" class="seccion seccion-alterna" aria-labelledby="how-title">
+    <h2 id="how-title">How the work is done</h2>
+    <p class="seccion-intro">The same rules for every project, so what you download behaves the way the page says.</p>
+    <ul class="tarjetas">
+      <li class="tarjeta">
+        <h3>Tested on the real device</h3>
+        <p>Nothing ships until it runs on my own board or gadget. What doesn't work is written down instead of being found halfway through your project.</p>
+      </li>
+      <li class="tarjeta">
+        <h3>Long-term kernels</h3>
+        <p>Images follow Linux's LTS branches and their stable updates, not a frozen vendor kernel. The next big update moves to the next LTS.</p>
+      </li>
+      <li class="tarjeta">
+        <h3>Everything published</h3>
+        <p>Patch series, defconfig, device trees and install scripts are on GitHub. You can rebuild any image yourself.</p>
+      </li>
+      <li class="tarjeta">
+        <h3>Credit where it's due</h3>
+        <p>Work taken from others keeps its authorship: the minimyth2 display series of Justin Suess and Jernej Škrabec, Marvin Wewer's PCIe driver, and mainline's A523 support by Andre Przywara, Chen-Yu Tsai and many more.</p>
+      </li>
+    </ul>
+  </section>
+
+  <section id="support" class="donar" aria-labelledby="support-title">
+    <h2 id="support-title">Made by one person, in spare time</h2>
+    <p>
+      Everything here is free and stays free, provided as it is with no support
+      contract. Keeping a kernel current is hours every month: following the
+      stable branch, retesting the hardware after each jump and fixing what breaks.
+    </p>
+    <p>If something here saved you an afternoon, consider a coffee.</p>
+    <p class="donar-acciones">
+      <a class="boton boton-kofi boton-grande" href="https://ko-fi.com/aurealnix">Support on Ko-fi</a>
+    </p>
+    <p class="donar-nota">Problems go to each repository's issues. Answers come in batches, usually once a month.</p>
+  </section>
+
+</main>
+
+<footer class="pie">
+  <p><strong>AurealNix</strong> · each project under its own license, see its repository.</p>
+  <p><a href="https://github.com/ut-slayer">github.com/ut-slayer</a> · <a href="https://ko-fi.com/aurealnix">ko-fi.com/aurealnix</a></p>
+  <p class="pie-nota">Linux is a registered trademark of Linus Torvalds. Not affiliated with Orange Pi, TrimUI, Allwinner or AICSemi; product names belong to their owners.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

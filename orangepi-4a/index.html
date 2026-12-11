@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en" data-tema="claro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Orange Pi 4A · AurealNix</title>
+<meta name="claude:search" content="AurealNix page for the Orange Pi 4A (Allwinner T527 / A523): mainline Linux 6.18 LTS images to download, a screenshot carousel, numbered install steps with commands, cards showing which hardware works, the project's journey from first boot to the latest release with the newest stop first, and an FAQ. Warm black and orange cards in dark mode, with a light mode button.">
+<meta name="description" content="Mainline Linux 6.18 LTS images for the Orange Pi 4A (Allwinner T527 / A523): accelerated desktop, HDMI audio, Wi-Fi, Ethernet, NVMe.">
+<script>try{var t=localStorage.getItem("aurealnix-tema");if(t)document.documentElement.setAttribute("data-tema",t)}catch(e){}</script>
+<link rel="stylesheet" href="../style.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'><rect x='3' y='3' width='18' height='18' rx='3' fill='none' stroke='%23fb923c' stroke-width='2'/><rect x='8' y='8' width='8' height='8' rx='1.5' fill='%23fb923c'/></svg>">
+</head>
+<body>
+
+<a class="saltar" href="#contenido">Skip to main content</a>
+
+<header class="cabecera">
+  <nav class="nav" aria-label="Main">
+    <a class="marca" href="../">
+      <svg class="marca-icono" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+        <rect x="3" y="3" width="18" height="18" rx="3" fill="none" stroke="currentColor" stroke-width="2"/>
+        <rect x="8" y="8" width="8" height="8" rx="1.5" fill="currentColor"/>
+      </svg>
+      <span>Aureal<strong>Nix</strong></span>
+    </a>
+    <ul class="nav-lista">
+      <li><a href="#images">Images</a></li>
+      <li><a href="#install">Install</a></li>
+      <li><a href="#hardware">Hardware</a></li>
+      <li><a href="#journey">Journey</a></li>
+      <li><a href="#faq">FAQ</a></li>
+    </ul>
+    <div class="nav-acciones">
+      <button type="button" id="tema" class="boton-tema" aria-pressed="false">Dark mode</button>
+      <a class="boton boton-kofi boton-compacto" href="https://ko-fi.com/aurealnix">Ko-fi</a>
+    </div>
+  </nav>
+</header>
+
+<main id="contenido">
+
+  <section class="portada">
+    <p class="version">Latest release v0.5 · kernel 6.18.55</p>
+    <h1>Mainline Linux for the Orange Pi 4A</h1>
+    <p class="entradilla">
+      Ready-to-flash images for the Allwinner T527 / A523 on kernel
+      <strong>6.18 LTS</strong>: an accelerated desktop, HDMI and headphone
+      audio, Wi-Fi, Ethernet and NVMe, on a board its vendor left on an old kernel.
+    </p>
+    <p class="portada-acciones">
+      <a class="boton boton-principal" href="#images">Download v0.5</a>
+      <a class="boton boton-secundario" href="https://github.com/ut-slayer/orangepi-4a-mainline">Kernel patches on GitHub</a>
+    </p>
+    <ul class="cifras">
+      <li><b>4</b><span>images to choose from</span></li>
+      <li><b>941</b><span>Mbit/s Ethernet (iperf3)</span></li>
+      <li><b>696</b><span>MHz GPU, the chip's top point</span></li>
+      <li><b>143</b><span>patches on vanilla 6.18.55</span></li>
+    </ul>
+  </section>
+
+  <section id="images" class="seccion seccion-alterna" aria-labelledby="images-title">
+    <h2 id="images-title">Pick an image</h2>
+    <p class="seccion-intro">Debian 13 or Ubuntu 26.04, all with the same kernel. Each download has a <code>.sha256</code> file beside it on the release page.</p>
+
+    <div class="galeria" aria-roledescription="carousel" aria-label="Screenshots from the board">
+      <div class="pista" id="pista" tabindex="0">
+        <figure class="diapo"><div class="marco"><img src="kubuntu-desktop.png" width="1360" height="768" alt="Kubuntu on Wayland with fastfetch showing kernel 6.18 and the T527 at 1.8 GHz"></div><figcaption><b>Kubuntu on Wayland.</b> fastfetch showing kernel 6.18 and the T527 at 1.8 GHz. (v0.4)</figcaption></figure>
+        <figure class="diapo"><div class="marco"><img src="kubuntu-plasma-1.png" width="1360" height="768" loading="lazy" alt="KDE Info Center showing Ubuntu 26.04, eight Cortex-A55 cores and the Mali-G57"></div><figcaption><b>Mali-G57 with Panfrost.</b> KDE Info Center on Ubuntu 26.04 with the GPU and all eight cores. (v0.4)</figcaption></figure>
+        <figure class="diapo"><div class="marco"><img src="kubuntu-plasma-2.png" width="1360" height="768" loading="lazy" alt="KDE System Monitor with CPU, memory and network history"></div><figcaption><b>System Monitor.</b> KDE Plasma at idle on the 2 GB board. (v0.4)</figcaption></figure>
+        <figure class="diapo"><div class="marco"><img src="gnome-menu.png" width="1360" height="768" loading="lazy" alt="GNOME on Debian 13 with a taskbar and application menu"></div><figcaption><b>GNOME on Debian 13.</b> Taskbar and application menu for people coming from other systems. (v0.4)</figcaption></figure>
+        <figure class="diapo"><div class="marco"><img src="gnome-music.png" width="1360" height="768" loading="lazy" alt="YouTube playing H.264 video at 720p in the GNOME web browser"></div><figcaption><b>YouTube in the GNOME browser.</b> H.264 video at 720p. (v0.4)</figcaption></figure>
+      </div>
+      <div class="controles">
+        <button type="button" id="anterior" aria-label="Previous screenshot">&#8249;</button>
+        <button type="button" id="siguiente" aria-label="Next screenshot">&#8250;</button>
+        <div class="puntos" id="puntos"></div>
+      </div>
+    </div>
+
+    <ul class="tarjetas">
+      <li class="tarjeta">
+        <span class="estado">Debian 13</span>
+        <h3>CLI / headless</h3>
+        <p>No desktop. For servers, NAS boxes and the console over HDMI. 205 MB.</p>
+        <div class="acciones"><a class="boton boton-principal boton-compacto" href="https://github.com/ut-slayer/orangepi-4a-mainline/releases/download/v0.5/aurealnix-opi4a-debian13-cli-v0.5.img.xz">Download</a></div>
+      </li>
+      <li class="tarjeta">
+        <span class="estado">Debian 13</span>
+        <h3>GNOME</h3>
+        <p>GNOME on Wayland with a taskbar, the Panfrost GPU and hardware video in the web browser. 725 MB.</p>
+        <div class="acciones"><a class="boton boton-principal boton-compacto" href="https://github.com/ut-slayer/orangepi-4a-mainline/releases/download/v0.5/aurealnix-opi4a-debian13-gnome-v0.5.img.xz">Download</a></div>
+      </li>
+      <li class="tarjeta">
+        <span class="estado">Ubuntu 26.04</span>
+        <h3>Kubuntu</h3>
+        <p>KDE Plasma on Wayland. The fastest desktop in glmark2, and the heaviest on memory. 1.19 GB.</p>
+        <div class="acciones"><a class="boton boton-principal boton-compacto" href="https://github.com/ut-slayer/orangepi-4a-mainline/releases/download/v0.5/aurealnix-opi4a-ubuntu2604-kubuntu-v0.5.img.xz">Download</a></div>
+      </li>
+      <li class="tarjeta">
+        <span class="estado aviso">Experimental</span>
+        <h3>Cinnamon</h3>
+        <p>Ubuntu 26.04 with Cinnamon on Wayland. New in v0.5, expect rough edges. 837 MB.</p>
+        <div class="acciones"><a class="boton boton-principal boton-compacto" href="https://github.com/ut-slayer/orangepi-4a-mainline/releases/download/v0.5/aurealnix-opi4a-ubuntu2604-cinnamon-wayland-experimental-v0.5.img.xz">Download</a></div>
+      </li>
+    </ul>
+  </section>
+
+  <section id="install" class="seccion" aria-labelledby="install-title">
+    <h2 id="install-title">Install</h2>
+    <p class="seccion-intro">From a Linux machine, with a microSD card of 16 GB or more and a card reader. balenaEtcher or Raspberry Pi Imager also work for writing the card.</p>
+    <ol class="pasos">
+      <li class="paso">
+        <h3>Download the image and its checksum</h3>
+        <p>Take the <code>.img.xz</code> you chose from the <a href="https://github.com/ut-slayer/orangepi-4a-mainline/releases/tag/v0.5">v0.5 release</a>, together with its <code>.sha256</code> file.</p>
+      </li>
+      <li class="paso">
+        <h3>Check the download</h3>
+        <p>Run it in the folder where both files are. If it doesn't say <em>OK</em>, download again.</p>
+        <pre class="codigo"><code>sha256sum -c aurealnix-opi4a-debian13-gnome-v0.5.img.xz.sha256</code></pre>
+      </li>
+      <li class="paso">
+        <h3>Find the card</h3>
+        <p>Look at the device name <strong>before</strong> writing anything. Getting it wrong overwrites the wrong disk.</p>
+        <pre class="codigo"><code>lsblk -o NAME,SIZE,TYPE,MOUNTPOINTS</code></pre>
+      </li>
+      <li class="paso">
+        <h3>Write the image to the microSD</h3>
+        <p>Replace <code>/dev/sdX</code> with the card from the previous step: the whole disk, not a partition.</p>
+        <pre class="codigo"><code>xzcat aurealnix-opi4a-debian13-gnome-v0.5.img.xz | sudo dd of=/dev/sdX bs=4M status=progress conv=fsync</code></pre>
+      </li>
+      <li class="paso">
+        <h3>Boot the board</h3>
+        <p>Insert the card, connect HDMI and network, and power it over USB-C. The first boot grows the file system to fill the card and makes new SSH keys, so give it a minute and don't pull the power.</p>
+      </li>
+      <li class="paso">
+        <h3>Log in and change the password</h3>
+        <p>User <code>user</code>, password <code>user</code>. SSH is on from the first boot, so change the password straight away.</p>
+        <pre class="codigo"><code>passwd</code></pre>
+      </li>
+    </ol>
+  </section>
+
+  <section id="hardware" class="seccion seccion-alterna" aria-labelledby="hardware-title">
+    <h2 id="hardware-title">What works, tested on the board</h2>
+    <p class="seccion-intro">Each item was checked on real hardware before it shipped. The README on GitHub has the details.</p>
+    <ul class="tarjetas hw">
+      <li class="tarjeta"><h3>HDMI display</h3><p>720p and 1080p, hotplug, hardware cursor and overlay planes.</p></li>
+      <li class="tarjeta"><h3>Mali-G57 GPU</h3><p>Panfrost, 150 to 696 MHz with frequency scaling.</p></li>
+      <li class="tarjeta"><h3>HDMI audio</h3><p>Sound to the TV through HDMI.</p></li>
+      <li class="tarjeta"><h3>Headphone jack</h3><p>With plug detection. Microphone and line-out not tested yet.</p></li>
+      <li class="tarjeta"><h3>Ethernet</h3><p>Gigabit: 941 Mbit/s receive, 939 Mbit/s send.</p></li>
+      <li class="tarjeta"><h3>Wi-Fi and Bluetooth</h3><p>2.4 and 5 GHz, power saving off to avoid drop-outs.</p></li>
+      <li class="tarjeta"><h3>NVMe on M.2</h3><p>Full-drive integrity tests on drives from two makers, no corrupted data.</p></li>
+      <li class="tarjeta"><h3>eMMC</h3><p>Read, write and booting from it.</p></li>
+      <li class="tarjeta"><h3>USB</h3><p>Four ports, all USB 2.0: the SoC gives its one USB 3 lane to the M.2 slot.</p></li>
+      <li class="tarjeta"><h3>CPU frequency scaling</h3><p>Up to 1.8 GHz on the big cores, throttling at 90 °C.</p></li>
+      <li class="tarjeta"><h3>Temperature sensors</h3><p>Five zones: both CPU clusters, GPU, NPU and memory.</p></li>
+      <li class="tarjeta parcial"><h3>Video decoding</h3><p>H.264 and H.265 in hardware. VP8 and VP9 fall back to software.</p></li>
+      <li class="tarjeta parcial"><h3>NPU</h3><p>Kernel support included, not loaded by default.</p></li>
+      <li class="tarjeta no"><h3>Suspend</h3><p>Turned off in every image until it is fixed.</p></li>
+    </ul>
+    <p class="leyenda"><span>Works</span><span class="p">Works in part</span><span class="n">Not yet</span></p>
+  </section>
+
+  <section id="journey" class="seccion" aria-labelledby="journey-title">
+    <h2 id="journey-title">From first boot to v0.5 in four months</h2>
+    <p class="seccion-intro">The work started on 21 June 2026 with a vanilla 6.18 kernel and a board that showed nothing on screen. Newest first: where it goes next, then the road back to day one.</p>
+    <p class="claves"><span><i></i>Release</span><span><i class="s"></i>Milestone on the board</span></p>
+    <ol class="trayecto" reversed>
+      <li class="parada proxima"><time>Next</time><div class="caja"><h3>Images on the next LTS kernel</h3><p>All images move to the next long-term kernel once it is released.</p></div></li>
+      <li class="parada actual"><time>14 Oct 2026</time><div class="caja"><h3><span class="rel">v0.5</span>Kernel 6.18.55 and Cinnamon</h3><p>NVMe built in, snaps working, and the published patch series exactly the images' kernel.</p></div></li>
+      <li class="parada"><time>24 Aug 2026</time><div class="caja"><h3><span class="rel">v0.4</span>Kubuntu, WireGuard and NAT</h3><p>Kernel 6.18.44 and a KDE Plasma image on Ubuntu 26.04. v0.4.1 added USB printers the same day.</p></div></li>
+      <li class="parada hito"><time>30 Jul 2026</time><div class="caja"><h3>GPU at 696 MHz</h3><p>The chip's top GPU operating point, validated under game load.</p></div></li>
+      <li class="parada"><time>26 Jul 2026</time><div class="caja"><h3><span class="rel">v0.3</span>GNOME and hardware video</h3><p>H.264 and H.265 in the web browser. The same day, NVMe passed full-drive integrity tests on two testers' drives.</p></div></li>
+      <li class="parada hito"><time>21 Jul 2026</time><div class="caja"><h3>Hardware video</h3><p>H.264 decoded by the video engine, and five display planes.</p></div></li>
+      <li class="parada hito"><time>19 Jul 2026</time><div class="caja"><h3>The GPU clock, measured</h3><p>The GPU divider turned out to skip cycles instead of dividing. Measuring it with the GPU's own counter gave the right frequencies.</p></div></li>
+      <li class="parada"><time>16 Jul 2026</time><div class="caja"><h3><span class="rel">v0.2</span>Headphone audio and a CLI image</h3><p>A new driver for the analog codec, with jack detection, plus a small headless image.</p></div></li>
+      <li class="parada"><time>14 Jul 2026</time><div class="caja"><h3><span class="rel">v0.1</span>Debian 13 with KDE Plasma</h3><p>First public image, kernel 6.18.38. CPU frequency scaling up to 1.8 GHz and five temperature zones.</p></div></li>
+      <li class="parada hito"><time>12 Jul 2026</time><div class="caja"><h3>A stable Plasma desktop</h3><p>KDE Plasma on Wayland with the GPU, and compressed AFBC buffers shown directly.</p></div></li>
+      <li class="parada hito"><time>10 Jul 2026</time><div class="caja"><h3>Wi-Fi</h3><p>The AP6256 module working with the mainline brcmfmac driver.</p></div></li>
+      <li class="parada hito"><time>8 Jul 2026</time><div class="caja"><h3>First login, first picture</h3><p>After weeks of a silent boot, a serial cable showed the kernel reaching the login prompt: the console only had the wrong name. Ethernet, the HDMI console and a real KMS display came up the same day.</p></div></li>
+      <li class="parada hito"><time>21 Jun 2026</time><div class="caja"><h3>Work starts</h3><p>A vanilla 6.18.36 kernel and a configuration for the Orange Pi 4A.</p></div></li>
+    </ol>
+  </section>
+
+  <section id="faq" class="seccion seccion-alterna" aria-labelledby="faq-title">
+    <h2 id="faq-title">Frequently asked questions</h2>
+    <div class="faq">
+      <details class="pregunta">
+        <summary>Does the 4 GB board work?</summary>
+        <div class="respuesta"><p>Yes. A tester confirmed the 4 GB variant, and the boot loader detects the amount of memory by itself, so the same image works on 2 GB and 4 GB boards.</p></div>
+      </details>
+      <details class="pregunta">
+        <summary>Why is there no USB 3.0?</summary>
+        <div class="respuesta"><p>The board has none. The SoC has a single lane shared between USB 3 and PCIe, and on this board it goes to the M.2 slot. The four USB-A ports are USB 2.0.</p></div>
+      </details>
+      <details class="pregunta">
+        <summary>Can I boot from the eMMC instead of a card?</summary>
+        <div class="respuesta"><p>Yes. A tester runs the CLI image entirely from an eMMC module, with the first-boot resize filling it. A step-by-step guide for installing to eMMC is still to be written.</p></div>
+      </details>
+      <details class="pregunta">
+        <summary>Can the root file system live on an NVMe drive?</summary>
+        <div class="respuesta"><p>Since v0.5 the NVMe driver is built into the kernel, so you can boot from the SD card with <code>root=</code> pointing at the NVMe partition and no initramfs. That setup has not been tested on a real drive yet: reports are welcome.</p></div>
+      </details>
+      <details class="pregunta">
+        <summary>Can I build the kernel myself?</summary>
+        <div class="respuesta"><p>Yes. The repository has the 143-patch series that applies on vanilla 6.18.55, the defconfig the images use and the board's device tree. Patches taken from others keep their original authors.</p></div>
+      </details>
+      <details class="pregunta">
+        <summary>Something doesn't work. Where do I report it?</summary>
+        <div class="respuesta"><p>Open an issue on GitHub with the image version and what you see. Answers come in batches, usually once a month when the images are refreshed.</p></div>
+      </details>
+    </div>
+  </section>
+
+  <section class="donar" aria-labelledby="support-title">
+    <h2 id="support-title">This project runs on donations</h2>
+    <p>The images are free and will stay free. Keeping them current is hours every month: following the stable kernel, retesting the hardware after each jump and fixing what breaks.</p>
+    <p>If they saved you an afternoon with an old vendor kernel, consider a coffee.</p>
+    <p class="donar-acciones"><a class="boton boton-kofi boton-grande" href="https://ko-fi.com/aurealnix">Support on Ko-fi</a></p>
+  </section>
+
+</main>
+
+<footer class="pie">
+  <p><strong>AurealNix</strong> for the Orange Pi 4A · kernel patches under GPL-2.0, as Linux. <a href="../">All projects</a></p>
+  <p>Display series from the minimyth2 work of Justin Suess and Jernej Škrabec, PCIe from Marvin Wewer, mainline A523 support by Andre Przywara, Chen-Yu Tsai and many others.</p>
+  <p class="pie-nota">Linux is a registered trademark of Linus Torvalds. Orange Pi is a trademark of Shenzhen Xunlong Software. This project is not affiliated with either.</p>
+</footer>
+
+<script src="../script.js"></script>
+</body>
+</html>

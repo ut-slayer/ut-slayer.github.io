@@ -220,8 +220,7 @@ code {
 .destacado .cuerpo { padding: clamp(1.2rem, 2.6vw, 1.9rem); display: flex; flex-direction: column; justify-content: center; }
 .destacado h3 { font-size: clamp(1.3rem, 3vw, 1.7rem); }
 .destacado .captura { background: #0e1116; display: grid; place-items: center; }
-.destacado .captura img { width: 100%; height: auto; aspect-ratio: 1360 / 768; object-fit: contain; transition: transform .35s ease; }
-.destacado:hover .captura img { transform: scale(1.02); }
+.destacado .captura img { width: 100%; height: auto; aspect-ratio: 1360 / 768; object-fit: contain; }
 @media (max-width: 760px) { .destacado { grid-template-columns: minmax(0, 1fr); } .destacado .captura { order: -1; } }
 
 /* ─── hardware status ────────────────────────────────────────────────── */
